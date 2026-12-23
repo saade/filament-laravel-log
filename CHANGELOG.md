@@ -19,10 +19,12 @@ All notable changes to `filament-laravel-log` will be documented in this file.
 ### Added
 
 - Support for Filament 5, next to Filament 4.
+- The page ships its own stylesheet, so it looks right, in right-to-left layouts too, without a custom theme.
 - Compressed (`.gz`) log files are shown decompressed.
 
 ### Changed
 
+- The toolbar layout no longer depends on Tailwind utility classes from your theme, so the file picker, actions and editor keep their spacing in every language.
 - The file picker lists the most recently changed files first and shows each file by its path from the log directory, not its full path on the server.
 - The confirmation for clearing says that it clears the selected file. It used to say "all site logs".
 - The editor is built with Ace 1.44.
